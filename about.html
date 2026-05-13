@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Global Hire</title>
+  <meta name="description" content="Learn about Global Hire — our mission, team, values, and the story behind one of the world's fastest-growing career enablement platforms." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50:  '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a5f',
+              950: '#0f1f3d',
+            }
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased">
+
+  <!-- NAV -->
+  <nav id="mainNav" class="sticky top-0 z-50 bg-white border-b border-slate-100 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="flex items-center gap-2 shrink-0">
+          <img src="Global_Hire_logo-02.jpg-removebg-preview-e1770449885278.png" alt="Global Hire" class="h-10 w-auto" />
+        </a>
+        <div class="hidden md:flex items-center gap-8">
+          <a href="index.html"    data-nav-link class="text-sm text-slate-600 hover:text-brand-600 transition-colors">Home</a>
+          <a href="services.html" data-nav-link class="text-sm text-slate-600 hover:text-brand-600 transition-colors">Services</a>
+          <a href="about.html"    data-nav-link class="text-sm text-slate-600 hover:text-brand-600 transition-colors">About</a>
+          <a href="contact.html"  data-nav-link class="text-sm text-slate-600 hover:text-brand-600 transition-colors">Contact</a>
+        </div>
+        <div class="hidden md:flex items-center gap-3">
+          <button data-open-login class="text-sm font-medium text-slate-700 hover:text-brand-600 transition-colors px-3 py-2">Log in</button>
+          <button data-open-login class="text-sm font-semibold bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-lg transition-colors">Get Started</button>
+        </div>
+        <button id="hamburger" aria-label="Toggle menu" aria-expanded="false" class="md:hidden p-2 rounded-lg hover:bg-slate-100 transition-colors">
+          <svg data-icon-bars width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg data-icon-close class="hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 bg-white px-4 py-4 space-y-1">
+      <a href="index.html"    data-nav-link class="block px-3 py-2 rounded-lg text-sm text-slate-600 hover:bg-slate-50 hover:text-brand-600 transition-colors">Home</a>
+      <a href="services.html" data-nav-link class="block px-3 py-2 rounded-lg text-sm text-slate-600 hover:bg-slate-50 hover:text-brand-600 transition-colors">Services</a>
+      <a href="about.html"    data-nav-link class="block px-3 py-2 rounded-lg text-sm text-slate-600 hover:bg-slate-50 hover:text-brand-600 transition-colors">About</a>
+      <a href="contact.html"  data-nav-link class="block px-3 py-2 rounded-lg text-sm text-slate-600 hover:bg-slate-50 hover:text-brand-600 transition-colors">Contact</a>
+      <div class="pt-3 border-t border-slate-100 flex gap-2">
+        <button data-open-login class="flex-1 text-sm font-medium text-slate-700 border border-slate-200 px-3 py-2 rounded-lg hover:bg-slate-50 transition-colors">Log in</button>
+        <button data-open-login class="flex-1 text-sm font-semibold bg-brand-600 text-white px-3 py-2 rounded-lg hover:bg-brand-700 transition-colors">Get Started</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="relative bg-brand-950 overflow-hidden py-16">
+    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+      <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="pageHeroGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="white" stroke-width="0.6" opacity="0.1"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#pageHeroGrid)" />
+      </svg>
+    </div>
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[180px] rounded-full bg-brand-600 opacity-[0.18] blur-[80px] pointer-events-none" aria-hidden="true"></div>
+    <div class="absolute bottom-0 left-0 w-48 h-48 rounded-full bg-brand-500 opacity-[0.08] blur-[60px] pointer-events-none" aria-hidden="true"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <nav class="text-sm text-slate-400 mb-4" aria-label="Breadcrumb">
+        <ol class="flex justify-center items-center gap-2">
+          <li><a href="index.html" class="hover:text-brand-400 transition-colors">Home</a></li>
+          <li><i data-lucide="chevron-right" class="w-3 h-3 text-slate-600 inline"></i></li>
+          <li class="text-white font-medium">About</li>
+        </ol>
+      </nav>
+      <p class="text-xs font-semibold tracking-widest text-brand-400 uppercase mb-3">Our Story</p>
+      <h1 class="text-4xl sm:text-5xl font-bold text-white mb-4">About Global Hire</h1>
+      <p class="text-lg text-slate-300 max-w-2xl mx-auto">We exist to break down the barriers between great talent and great opportunity — wherever in the world they may be.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT CONTENT (2-col) -->
+  <section class="py-20 bg-white" data-animate data-delay="0">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+        <!-- Text -->
+        <div>
+          <p class="text-xs font-semibold tracking-widest text-brand-600 uppercase mb-3">Who We Are</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-6">Built by recruiters, for candidates</h2>
+          <div class="space-y-4 text-slate-500 leading-relaxed">
+            <p>Global Hire was founded by a team of international recruiters who had seen first-hand how talented professionals were held back — not by their skills, but by a lack of access, guidance, and representation in global hiring markets.</p>
+            <p>We built a platform that combines human expertise with the reach of modern technology: certified career coaches, a global employer network spanning 30+ countries, and a transparent tracking system that keeps candidates informed every step of the way.</p>
+            <p>Since launch, we have placed over 1,200 professionals in roles across the US, UK, Canada, Australia, the Middle East, and Southeast Asia. Our 94% placement rate and 4.9-star candidate satisfaction score are the result of a single-minded focus on outcomes, not activity.</p>
+          </div>
+        </div>
+        <!-- Visual panel -->
+        <div class="bg-gradient-to-br from-brand-950 to-brand-900 rounded-2xl p-10 text-white">
+          <div class="grid grid-cols-2 gap-6">
+            <div class="bg-white/10 rounded-xl p-6 text-center">
+              <div class="text-4xl font-bold text-white mb-1">500<span class="text-brand-300">+</span></div>
+              <div class="text-xs text-brand-300 font-semibold uppercase tracking-widest">Placements</div>
+            </div>
+            <div class="bg-white/10 rounded-xl p-6 text-center">
+              <div class="text-4xl font-bold text-white mb-1">30<span class="text-brand-300">+</span></div>
+              <div class="text-xs text-brand-300 font-semibold uppercase tracking-widest">Countries</div>
+            </div>
+            <div class="bg-white/10 rounded-xl p-6 text-center">
+              <div class="text-4xl font-bold text-white mb-1">94<span class="text-brand-300">%</span></div>
+              <div class="text-xs text-brand-300 font-semibold uppercase tracking-widest">Placement Rate</div>
+            </div>
+            <div class="bg-white/10 rounded-xl p-6 text-center">
+              <div class="text-4xl font-bold text-white mb-1">4.9<span class="text-brand-300">★</span></div>
+              <div class="text-xs text-brand-300 font-semibold uppercase tracking-widest">Avg. Rating</div>
+            </div>
+          </div>
+          <p class="text-slate-300 text-sm mt-8 text-center leading-relaxed">Trusted by professionals from 30+ countries and counting.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <section class="bg-brand-600 py-12" data-animate data-delay="0">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div>
+          <div class="text-3xl sm:text-4xl font-bold text-white mb-1">
+            <span data-counter data-target="500">0</span>+
+          </div>
+          <div class="text-brand-100 text-sm font-medium">Candidates Placed</div>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-bold text-white mb-1">
+            <span data-counter data-target="30">0</span>+
+          </div>
+          <div class="text-brand-100 text-sm font-medium">Countries Covered</div>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-bold text-white mb-1">
+            <span data-counter data-target="200">0</span>+
+          </div>
+          <div class="text-brand-100 text-sm font-medium">Employer Partners</div>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-bold text-white mb-1">
+            <span data-counter data-target="8">0</span>+
+          </div>
+          <div class="text-brand-100 text-sm font-medium">Years Experience</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION / VISION / VALUES -->
+  <section class="py-20 bg-white" data-animate data-delay="0">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <p class="text-xs font-semibold tracking-widest text-brand-600 uppercase mb-3">What Drives Us</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Mission, Vision &amp; Values</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Mission -->
+        <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100" data-animate data-delay="0">
+          <div class="w-12 h-12 bg-brand-600 rounded-xl flex items-center justify-center mb-5">
+            <i data-lucide="target" class="w-6 h-6 text-white"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Our Mission</h3>
+          <p class="text-slate-500 leading-relaxed">To democratise access to global career opportunities by equipping every professional with the tools, guidance, and connections they need to compete and succeed — regardless of geography.</p>
+        </div>
+        <!-- Vision -->
+        <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100" data-animate data-delay="100">
+          <div class="w-12 h-12 bg-brand-600 rounded-xl flex items-center justify-center mb-5">
+            <i data-lucide="eye" class="w-6 h-6 text-white"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Our Vision</h3>
+          <p class="text-slate-500 leading-relaxed">A world where the best opportunities find the best people — efficiently, fairly, and transparently. We are building the infrastructure that makes that world a reality, one placement at a time.</p>
+        </div>
+        <!-- Values -->
+        <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100" data-animate data-delay="200">
+          <div class="w-12 h-12 bg-brand-600 rounded-xl flex items-center justify-center mb-5">
+            <i data-lucide="heart" class="w-6 h-6 text-white"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Our Values</h3>
+          <ul class="space-y-2 text-slate-500">
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600 shrink-0"></i>Transparency in every interaction</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600 shrink-0"></i>Candidate outcomes above all else</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600 shrink-0"></i>Continuous improvement &amp; accountability</li>
+            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-600 shrink-0"></i>Inclusive, borderless opportunity</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE WORK -->
+  <section class="py-20 bg-slate-50" data-animate data-delay="0">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <p class="text-xs font-semibold tracking-widest text-brand-600 uppercase mb-3">Our Process</p>
+        <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-4">How We Work</h2>
+        <p class="text-slate-500 max-w-xl mx-auto">A structured, transparent process — from your first consultation to your first day in role.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Step 1 -->
+        <div class="relative bg-white rounded-2xl p-8 border border-slate-100 shadow-sm" data-animate data-delay="0">
+          <div class="absolute -top-4 left-8 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
+          <div class="w-12 h-12 bg-brand-50 rounded-xl flex items-center justify-center mb-5 mt-2">
+            <i data-lucide="clipboard-list" class="w-6 h-6 text-brand-600"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-3">Discovery &amp; Assessment</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">We start with a deep-dive consultation to understand your skills, goals, target markets, and timeline. No generic templates — everything is tailored from day one.</p>
+        </div>
+        <!-- Step 2 -->
+        <div class="relative bg-white rounded-2xl p-8 border border-slate-100 shadow-sm" data-animate data-delay="100">
+          <div class="absolute -top-4 left-8 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
+          <div class="w-12 h-12 bg-brand-50 rounded-xl flex items-center justify-center mb-5 mt-2">
+            <i data-lucide="settings" class="w-6 h-6 text-brand-600"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-3">Preparation &amp; Activation</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">Your coach rebuilds your resume, LinkedIn, and pitch. We activate your profile across our employer network and start sourcing matched opportunities immediately.</p>
+        </div>
+        <!-- Step 3 -->
+        <div class="relative bg-white rounded-2xl p-8 border border-slate-100 shadow-sm" data-animate data-delay="200">
+          <div class="absolute -top-4 left-8 w-8 h-8 bg-brand-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
+          <div class="w-12 h-12 bg-brand-50 rounded-xl flex items-center justify-center mb-5 mt-2">
+            <i data-lucide="rocket" class="w-6 h-6 text-brand-600"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 mb-3">Placement &amp; Beyond</h3>
+          <p class="text-slate-500 text-sm leading-relaxed">We manage every application, prep you for interviews, and negotiate your offer. After placement, our support continues through onboarding and your first 90 days.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARTNER / CTA -->
+  <section class="bg-brand-600 py-16">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="text-xs font-semibold tracking-widest text-brand-200 uppercase mb-3">Ready to begin?</p>
+      <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">Start Your Global Career Journey</h2>
+      <p class="text-brand-100 text-lg mb-8">Talk to a career advisor today and get a free personalised roadmap to your next role.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="contact.html" class="inline-flex items-center justify-center gap-2 bg-white text-brand-700 font-semibold px-8 py-4 rounded-xl hover:bg-brand-50 transition-colors text-base shadow-lg">
+          Book a Free Consultation <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+        <a href="services.html" class="inline-flex items-center justify-center gap-2 border-2 border-white/40 text-white font-semibold px-8 py-4 rounded-xl hover:bg-white/10 transition-colors text-base">
+          Explore Services
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-brand-950 text-slate-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        <div class="lg:col-span-1">
+          <img src="Global_Hire_logo-02.jpg-removebg-preview-e1770449885278.png" alt="Global Hire" class="h-10 w-auto brightness-0 invert mb-4" />
+          <p class="text-sm text-slate-400 leading-relaxed mb-5">Career enablement &amp; global recruitment — connecting talent with opportunity across 30+ countries.</p>
+          <div class="flex items-center gap-3">
+            <a href="https://wa.me/917984684508" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
+              <i data-lucide="message-circle" class="w-4 h-4 text-brand-400"></i>
+            </a>
+            <a href="mailto:Info@global-hire.in" aria-label="Email" class="w-9 h-9 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
+              <i data-lucide="mail" class="w-4 h-4 text-brand-400"></i>
+            </a>
+            <a href="tel:+917984684508" aria-label="Phone" class="w-9 h-9 bg-white/10 hover:bg-white/20 rounded-lg flex items-center justify-center transition-colors">
+              <i data-lucide="phone" class="w-4 h-4 text-brand-400"></i>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4">Services</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="services.html" class="text-slate-400 hover:text-white transition-colors">Resume Building</a></li>
+            <li><a href="services.html" class="text-slate-400 hover:text-white transition-colors">Interview Training</a></li>
+            <li><a href="services.html" class="text-slate-400 hover:text-white transition-colors">Global Job Access</a></li>
+            <li><a href="services.html" class="text-slate-400 hover:text-white transition-colors">Candidate Portal</a></li>
+            <li><a href="services.html" class="text-slate-400 hover:text-white transition-colors">Placement Support</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4">Company</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="about.html"   class="text-slate-400 hover:text-white transition-colors">About Us</a></li>
+            <li><a href="contact.html" class="text-slate-400 hover:text-white transition-colors">Contact</a></li>
+            <li><a href="#"            class="text-slate-400 hover:text-white transition-colors">Privacy Policy</a></li>
+            <li><a href="#"            class="text-slate-400 hover:text-white transition-colors">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4">Contact</h4>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2 text-slate-400">
+              <i data-lucide="map-pin" class="w-4 h-4 text-brand-400 mt-0.5 shrink-0"></i>
+              7901 4th St N, STE 300<br/>St. Petersburg, FL 33702
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="phone" class="w-4 h-4 text-brand-400 shrink-0"></i>
+              <a href="tel:+917984684508" class="text-slate-400 hover:text-white transition-colors">+91 79846 84508</a>
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-brand-400 shrink-0"></i>
+              <a href="mailto:Info@global-hire.in" class="text-slate-400 hover:text-white transition-colors">Info@global-hire.in</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; 2026 Global Hire. All rights reserved.</p>
+        <p>Career enablement &amp; global recruitment</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/917984684508" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+     class="fixed bottom-6 right-6 z-40 w-14 h-14 bg-emerald-500 hover:bg-emerald-600 text-white rounded-full shadow-lg flex items-center justify-center transition-colors">
+    <i data-lucide="message-circle" class="w-6 h-6"></i>
+  </a>
+
+  <!-- LOGIN MODAL -->
+  <div id="loginModal" class="hidden fixed inset-0 z-[100] items-center justify-center bg-black/50 backdrop-blur-sm px-4">
+    <div class="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden">
+      <div class="flex items-center justify-between px-6 pt-6 pb-4 border-b border-slate-100">
+        <div class="flex gap-6">
+          <button data-modal-tab="login" class="text-sm font-semibold pb-2 border-b-2 border-brand-600 text-brand-600 transition-colors">Log In</button>
+          <button data-modal-tab="signup" class="text-sm font-semibold pb-2 border-b-2 border-transparent text-slate-500 transition-colors">Sign Up</button>
+        </div>
+        <button id="modalClose" aria-label="Close" class="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-100 transition-colors">
+          <i data-lucide="x" class="w-4 h-4 text-slate-500"></i>
+        </button>
+      </div>
+      <div data-modal-form="login" class="px-6 py-6">
+        <div id="loginFields">
+          <form id="loginFormEl" novalidate>
+            <div class="mb-4" data-field-group>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Email</label>
+              <input name="login-email" type="email" placeholder="you@example.com"
+                     class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 transition" />
+              <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+            </div>
+            <div class="mb-2" data-field-group>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Password</label>
+              <input name="login-pass" type="password" placeholder="••••••••"
+                     class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 transition" />
+              <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+            </div>
+            <div class="flex justify-end mb-5">
+              <button type="button" id="forgotLink" class="text-xs text-brand-600 hover:underline">Forgot password?</button>
+            </div>
+            <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-semibold py-2.5 rounded-lg transition-colors text-sm">Log In</button>
+          </form>
+        </div>
+        <div id="forgotFields" class="hidden">
+          <form id="forgotFormEl" novalidate>
+            <p class="text-sm text-slate-500 mb-4">Enter your email and we'll send a reset link.</p>
+            <div class="mb-5" data-field-group>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Email</label>
+              <input name="forgot-email" type="email" placeholder="you@example.com"
+                     class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 transition" />
+              <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+            </div>
+            <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-semibold py-2.5 rounded-lg transition-colors text-sm mb-3">Send Reset Link</button>
+            <button type="button" id="backToLogin" class="w-full text-sm text-slate-500 hover:text-brand-600 transition-colors">Back to Log In</button>
+          </form>
+        </div>
+      </div>
+      <div data-modal-form="signup" class="hidden px-6 py-6">
+        <form id="signupFormEl" novalidate>
+          <div class="mb-4" data-field-group>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Full Name</label>
+            <input name="signup-name" type="text" placeholder="Jane Smith"
+                   class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 transition" />
+            <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+          </div>
+          <div class="mb-4" data-field-group>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Email</label>
+            <input name="signup-email" type="email" placeholder="you@example.com"
+                   class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 transition" />
+            <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+          </div>
+          <div class="mb-6" data-field-group>
+            <label class="block text-sm font-medium text-slate-700 mb-1">Password</label>
+            <input name="signup-pass" type="password" placeholder="Min. 6 characters"
+                   class="w-full border border-slate-300 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 transition" />
+            <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+          </div>
+          <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-semibold py-2.5 rounded-lg transition-colors text-sm">Create Account</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- COOKIE BANNER -->
+  <div id="cookieBanner" class="hidden fixed bottom-0 inset-x-0 z-50 bg-slate-900 border-t border-slate-700 px-4 py-4">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-slate-300 text-center sm:text-left">
+        We use cookies to improve your experience. See our <a href="#" class="text-brand-400 hover:underline">Privacy Policy</a>.
+      </p>
+      <div class="flex items-center gap-3 shrink-0">
+        <button id="cookieDecline" class="text-xs font-medium text-slate-400 hover:text-white transition-colors px-4 py-2 border border-slate-600 rounded-lg">Decline</button>
+        <button id="cookieAccept" class="text-xs font-semibold bg-brand-600 hover:bg-brand-700 text-white px-4 py-2 rounded-lg transition-colors">Accept All</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

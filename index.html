@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Hire — India's Trusted Career Platform</title>
+  <meta name="description" content="Global Hire supports students, freshers, and early-career professionals with resume building, skills training, and direct access to national and international job opportunities." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd',
+              400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8',
+              800: '#1e40af', 900: '#1e3a5f', 950: '#0f1f3d',
+            }
+          },
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans text-slate-900 antialiased">
+
+<!-- ===== NAV ===== -->
+<nav id="mainNav" class="fixed top-0 left-0 right-0 z-30 bg-white border-b border-slate-200 transition-shadow duration-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <a href="index.html" class="flex-shrink-0">
+        <img src="Global_Hire_logo-02.jpg-removebg-preview-e1770449885278.png" alt="Global Hire" class="h-10 w-auto" />
+      </a>
+      <div class="hidden md:flex items-center gap-6">
+        <a href="index.html" data-nav-link class="text-slate-600 hover:text-brand-600 font-medium text-sm transition-colors duration-200 pb-0.5">Home</a>
+        <a href="services.html" data-nav-link class="text-slate-600 hover:text-brand-600 font-medium text-sm transition-colors duration-200 pb-0.5">Services</a>
+        <a href="about.html" data-nav-link class="text-slate-600 hover:text-brand-600 font-medium text-sm transition-colors duration-200 pb-0.5">About Us</a>
+        <a href="contact.html" data-nav-link class="text-slate-600 hover:text-brand-600 font-medium text-sm transition-colors duration-200 pb-0.5">Contact Us</a>
+      </div>
+      <div class="hidden md:flex items-center gap-3">
+        <button data-open-login class="text-slate-600 hover:text-brand-600 font-medium text-sm transition-colors duration-200 px-3 py-2">Login</button>
+        <a href="contact.html" class="bg-brand-600 hover:bg-brand-700 text-white font-semibold px-5 py-2 rounded-lg text-sm transition-colors duration-200">Get Started</a>
+      </div>
+      <button id="hamburger" class="md:hidden p-2 rounded-lg text-slate-500 hover:bg-slate-100 transition-colors duration-200" aria-label="Toggle menu" aria-expanded="false">
+        <svg data-icon-bars class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg data-icon-close class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-100 bg-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-3 space-y-1">
+      <a href="index.html" data-nav-link class="flex items-center px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-brand-600 hover:bg-brand-50 rounded-lg transition-colors duration-200">Home</a>
+      <a href="services.html" data-nav-link class="flex items-center px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-brand-600 hover:bg-brand-50 rounded-lg transition-colors duration-200">Services</a>
+      <a href="about.html" data-nav-link class="flex items-center px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-brand-600 hover:bg-brand-50 rounded-lg transition-colors duration-200">About Us</a>
+      <a href="contact.html" data-nav-link class="flex items-center px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-brand-600 hover:bg-brand-50 rounded-lg transition-colors duration-200">Contact Us</a>
+      <div class="pt-3 pb-1 border-t border-slate-100 flex flex-col gap-2">
+        <button data-open-login class="text-left px-3 py-2.5 text-sm font-medium text-slate-600 hover:text-brand-600 rounded-lg">Login</button>
+        <a href="contact.html" class="block bg-brand-600 hover:bg-brand-700 text-white font-semibold px-4 py-2.5 rounded-lg text-sm text-center transition-colors duration-200">Get Started</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<!-- ===== HERO ===== -->
+<section class="relative bg-brand-950 overflow-hidden pt-24 pb-20">
+
+  <!-- SVG grid overlay -->
+  <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="heroGrid" width="64" height="64" patternUnits="userSpaceOnUse">
+          <path d="M 64 0 L 0 0 0 64" fill="none" stroke="white" stroke-width="0.5" opacity="0.08"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#heroGrid)" />
+    </svg>
+  </div>
+
+  <!-- Glow orbs -->
+  <div class="absolute -top-32 -left-32 w-[500px] h-[500px] rounded-full bg-brand-600 opacity-[0.12] blur-[100px] pointer-events-none" aria-hidden="true"></div>
+  <div class="absolute bottom-0 right-0 w-[400px] h-[400px] rounded-full bg-brand-500 opacity-[0.10] blur-[80px] pointer-events-none" aria-hidden="true"></div>
+  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[200px] rounded-full bg-brand-700 opacity-[0.07] blur-[60px] pointer-events-none" aria-hidden="true"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+      <!-- LEFT -->
+      <div data-animate data-delay="0">
+        <img src="Global_Hire_logo-02.jpg-removebg-preview-e1770449885278.png" alt="Global Hire" class="h-16 lg:h-20 w-auto brightness-0 invert mb-5" />
+        <span class="inline-flex items-center gap-2 text-xs font-semibold tracking-widest uppercase text-brand-400 mb-5">
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-400 inline-block"></span>
+          India's Trusted Career Platform
+        </span>
+        <h1 class="text-4xl lg:text-5xl font-bold text-white tracking-tight leading-tight">
+          Launch Your Career With Verified Global Opportunities
+        </h1>
+        <p class="text-lg text-slate-300 leading-relaxed mt-5 mb-8">
+          Global Hire supports students, freshers, and early-career professionals with resume building, skills training, and direct access to national and international job opportunities.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="contact.html" class="bg-brand-600 hover:bg-brand-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors duration-200 shadow-lg shadow-brand-900/50">Start Your Career</a>
+          <a href="services.html" class="border border-white/20 text-white hover:bg-white/10 font-semibold px-6 py-3 rounded-lg transition-colors duration-200">Explore Services</a>
+        </div>
+        <div class="flex flex-wrap gap-5 mt-8">
+          <div class="flex items-center gap-1.5 text-sm text-slate-300">
+            <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+            500+ Placements
+          </div>
+          <div class="flex items-center gap-1.5 text-sm text-slate-300">
+            <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+            30+ Countries
+          </div>
+          <div class="flex items-center gap-1.5 text-sm text-slate-300">
+            <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+            Verified Opportunities
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: Contact form card -->
+      <div data-animate data-delay="150">
+        <!-- Subtle outer glow ring -->
+        <div class="relative">
+          <div class="absolute -inset-1 bg-gradient-to-br from-brand-500/30 to-brand-700/10 rounded-3xl blur-sm pointer-events-none" aria-hidden="true"></div>
+          <div class="relative bg-white rounded-2xl shadow-2xl p-8">
+            <div class="mb-6">
+              <div class="flex items-center gap-2 mb-1">
+                <div class="w-2 h-2 rounded-full bg-emerald-500"></div>
+                <span class="text-xs font-semibold text-emerald-600 tracking-wide uppercase">Free Consultation</span>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">Get Started Today</h3>
+              <p class="text-sm text-slate-500 mt-1">Our team will reach out within 24 hours.</p>
+            </div>
+            <form id="heroForm" novalidate>
+              <div class="mb-4" data-field-group>
+                <label class="block text-sm font-medium text-slate-700 mb-1.5" for="hero-name">Full Name</label>
+                <input type="text" id="hero-name" name="hero-name" placeholder="Your full name" autocomplete="name"
+                  class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-colors duration-200" />
+                <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+              </div>
+              <div class="mb-4" data-field-group>
+                <label class="block text-sm font-medium text-slate-700 mb-1.5" for="hero-email">Email Address</label>
+                <input type="email" id="hero-email" name="hero-email" placeholder="you@email.com" autocomplete="email"
+                  class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-colors duration-200" />
+                <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+              </div>
+              <div class="mb-4" data-field-group>
+                <label class="block text-sm font-medium text-slate-700 mb-1.5" for="hero-phone">Phone Number</label>
+                <input type="tel" id="hero-phone" name="hero-phone" placeholder="+91 00000 00000" autocomplete="tel"
+                  class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-colors duration-200" />
+                <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+              </div>
+              <div class="mb-5" data-field-group>
+                <label class="block text-sm font-medium text-slate-700 mb-1.5" for="hero-message">Message</label>
+                <textarea id="hero-message" name="hero-message" rows="3" placeholder="Tell us about your career goals..."
+                  class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-colors duration-200 resize-none"></textarea>
+                <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+              </div>
+              <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-semibold py-3 rounded-lg transition-colors duration-200 shadow-md shadow-brand-200">Send Message</button>
+            </form>
+            <p class="text-xs text-slate-400 mt-3 text-center">By submitting you agree to our Privacy Policy</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATS BAR ===== -->
+<section class="bg-slate-50 border-y border-slate-200 py-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-2 md:grid-cols-4">
+      <div data-animate data-delay="0" class="text-center py-6 px-4 border-r border-b md:border-b-0 border-slate-200">
+        <div class="text-4xl font-bold text-brand-600"><span data-counter data-target="500">0</span>+</div>
+        <div class="text-sm text-slate-500 font-medium mt-1">Successful Placements</div>
+      </div>
+      <div data-animate data-delay="100" class="text-center py-6 px-4 border-b md:border-b-0 md:border-r border-slate-200">
+        <div class="text-4xl font-bold text-brand-600"><span data-counter data-target="30">0</span>+</div>
+        <div class="text-sm text-slate-500 font-medium mt-1">Countries Served</div>
+      </div>
+      <div data-animate data-delay="200" class="text-center py-6 px-4 border-r border-slate-200">
+        <div class="text-4xl font-bold text-brand-600"><span data-counter data-target="200">0</span>+</div>
+        <div class="text-sm text-slate-500 font-medium mt-1">Students Trained</div>
+      </div>
+      <div data-animate data-delay="300" class="text-center py-6 px-4">
+        <div class="text-4xl font-bold text-brand-600"><span data-counter data-target="95">0</span>%</div>
+        <div class="text-sm text-slate-500 font-medium mt-1">Satisfaction Rate</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT SECTION ===== -->
+<section class="bg-white py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+      <!-- LEFT: Visual panel -->
+      <div data-animate data-delay="0" class="bg-gradient-to-br from-brand-950 to-brand-900 rounded-2xl p-10 text-white relative overflow-hidden">
+        <!-- Decorative dots -->
+        <div class="absolute top-0 right-0 w-48 h-48 opacity-10" aria-hidden="true">
+          <svg viewBox="0 0 120 120" fill="white" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="10" cy="10" r="2"/><circle cx="30" cy="10" r="2"/><circle cx="50" cy="10" r="2"/><circle cx="70" cy="10" r="2"/><circle cx="90" cy="10" r="2"/><circle cx="110" cy="10" r="2"/>
+            <circle cx="10" cy="30" r="2"/><circle cx="30" cy="30" r="2"/><circle cx="50" cy="30" r="2"/><circle cx="70" cy="30" r="2"/><circle cx="90" cy="30" r="2"/><circle cx="110" cy="30" r="2"/>
+            <circle cx="10" cy="50" r="2"/><circle cx="30" cy="50" r="2"/><circle cx="50" cy="50" r="2"/><circle cx="70" cy="50" r="2"/><circle cx="90" cy="50" r="2"/><circle cx="110" cy="50" r="2"/>
+            <circle cx="10" cy="70" r="2"/><circle cx="30" cy="70" r="2"/><circle cx="50" cy="70" r="2"/><circle cx="70" cy="70" r="2"/><circle cx="90" cy="70" r="2"/>
+            <circle cx="10" cy="90" r="2"/><circle cx="30" cy="90" r="2"/><circle cx="50" cy="90" r="2"/>
+          </svg>
+        </div>
+        <div class="text-7xl font-serif text-brand-700 leading-none mb-2 select-none" aria-hidden="true">"</div>
+        <span class="text-brand-300 text-xs font-semibold tracking-widest uppercase">About Global Hire</span>
+        <h2 class="mt-3 text-2xl font-bold text-white leading-tight">Your Career Partner for Students &amp; Job Seekers</h2>
+        <p class="mt-4 text-slate-300 text-sm leading-relaxed">We are a career enablement and recruitment platform built for India's graduates. We don't just post jobs — we prepare you, coach you, and stand beside you until you get hired.</p>
+        <div class="grid grid-cols-2 gap-4 mt-8">
+          <div><div class="text-2xl font-bold text-white">500+</div><div class="text-xs text-slate-400 mt-0.5">Placements</div></div>
+          <div><div class="text-2xl font-bold text-white">30+</div><div class="text-xs text-slate-400 mt-0.5">Countries</div></div>
+          <div><div class="text-2xl font-bold text-white">200+</div><div class="text-xs text-slate-400 mt-0.5">Students</div></div>
+          <div><div class="text-2xl font-bold text-white">15+</div><div class="text-xs text-slate-400 mt-0.5">Partners</div></div>
+        </div>
+        <a href="about.html" class="mt-8 inline-flex items-center gap-2 border border-white/30 text-white hover:bg-white/10 font-semibold px-5 py-2.5 rounded-lg text-sm transition-colors duration-200">
+          Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <!-- RIGHT: Text content -->
+      <div data-animate data-delay="150">
+        <span class="text-xs font-semibold tracking-widest uppercase text-brand-600">Why Choose Us</span>
+        <h2 class="mt-3 text-3xl font-bold text-slate-900 tracking-tight leading-tight">We Prepare You to Get Hired, Not Just Apply</h2>
+        <p class="mt-4 text-slate-600 leading-relaxed">Most job seekers focus on applying. We focus on preparing. Our platform gives you everything you need to become the candidate employers actually want to hire.</p>
+        <ul class="mt-6 space-y-3">
+          <li class="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
+            <i data-lucide="check-circle" class="w-5 h-5 text-brand-600 mt-0.5 flex-shrink-0"></i>
+            Career-focused mentorship from day one
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
+            <i data-lucide="check-circle" class="w-5 h-5 text-brand-600 mt-0.5 flex-shrink-0"></i>
+            Global job exposure across 30+ countries
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
+            <i data-lucide="check-circle" class="w-5 h-5 text-brand-600 mt-0.5 flex-shrink-0"></i>
+            Fully transparent process with no hidden fees
+          </li>
+          <li class="flex items-start gap-3 text-sm text-slate-700 leading-relaxed">
+            <i data-lucide="check-circle" class="w-5 h-5 text-brand-600 mt-0.5 flex-shrink-0"></i>
+            Continuous support until placement and beyond
+          </li>
+        </ul>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex items-start gap-3">
+            <div class="bg-brand-50 rounded-lg p-2 flex-shrink-0"><i data-lucide="compass" class="w-5 h-5 text-brand-600"></i></div>
+            <div>
+              <div class="text-sm font-semibold text-slate-900">Career Guidance</div>
+              <div class="text-xs text-slate-500 mt-0.5">Personalized mentoring for students and freshers</div>
+            </div>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 flex items-start gap-3">
+            <div class="bg-brand-50 rounded-lg p-2 flex-shrink-0"><i data-lucide="globe" class="w-5 h-5 text-brand-600"></i></div>
+            <div>
+              <div class="text-sm font-semibold text-slate-900">Global Job Access</div>
+              <div class="text-xs text-slate-500 mt-0.5">Verified opportunities updated weekly</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section class="bg-slate-50 py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14" data-animate>
+      <span class="text-xs font-semibold tracking-widest uppercase text-brand-600">Why Students Choose Global Hire</span>
+      <h2 class="mt-3 text-3xl font-bold text-slate-900 tracking-tight">Everything You Need to Get Job-Ready</h2>
+      <p class="mt-4 text-slate-600 leading-relaxed">A structured approach that takes you from graduate to globally employed.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+      <!-- Card 1 — Blue -->
+      <div data-animate data-delay="0" class="bg-white border border-slate-200 rounded-xl p-7 hover:border-transparent hover:ring-2 hover:ring-brand-500 hover:shadow-lg hover:-translate-y-1 transition-all duration-200">
+        <div class="bg-blue-50 rounded-lg p-3 w-fit mb-4"><i data-lucide="users" class="w-6 h-6 text-brand-600"></i></div>
+        <h3 class="text-base font-semibold text-slate-900 mb-2">Career Mentorship</h3>
+        <p class="text-sm text-slate-600 leading-relaxed mb-4">One-on-one guidance to help you identify the right career path, build confidence, and navigate the job market with a clear strategy.</p>
+        <a href="services.html" class="text-sm font-semibold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1 transition-colors duration-200">Learn how <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+      </div>
+      <!-- Card 2 — Violet -->
+      <div data-animate data-delay="100" class="bg-white border border-slate-200 rounded-xl p-7 hover:border-transparent hover:ring-2 hover:ring-violet-500 hover:shadow-lg hover:-translate-y-1 transition-all duration-200">
+        <div class="bg-violet-50 rounded-lg p-3 w-fit mb-4"><i data-lucide="graduation-cap" class="w-6 h-6 text-violet-600"></i></div>
+        <h3 class="text-base font-semibold text-slate-900 mb-2">Job-Ready Training</h3>
+        <p class="text-sm text-slate-600 leading-relaxed mb-4">Technical and soft skills training, mock interviews, and boot camps designed to make you competitive in today's global job market.</p>
+        <a href="services.html" class="text-sm font-semibold text-violet-600 hover:text-violet-700 inline-flex items-center gap-1 transition-colors duration-200">Learn how <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+      </div>
+      <!-- Card 3 — Emerald -->
+      <div data-animate data-delay="200" class="bg-white border border-slate-200 rounded-xl p-7 hover:border-transparent hover:ring-2 hover:ring-emerald-500 hover:shadow-lg hover:-translate-y-1 transition-all duration-200">
+        <div class="bg-emerald-50 rounded-lg p-3 w-fit mb-4"><i data-lucide="briefcase" class="w-6 h-6 text-emerald-600"></i></div>
+        <h3 class="text-base font-semibold text-slate-900 mb-2">Verified Job Access</h3>
+        <p class="text-sm text-slate-600 leading-relaxed mb-4">Real national and international job openings — screened and verified by our team — updated regularly and matched to your profile.</p>
+        <a href="services.html" class="text-sm font-semibold text-emerald-600 hover:text-emerald-700 inline-flex items-center gap-1 transition-colors duration-200">Learn how <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div data-animate data-delay="0" class="bg-white border border-slate-200 rounded-xl px-5 py-4 flex items-center gap-3 hover:border-transparent hover:ring-2 hover:ring-brand-500 transition-all duration-200">
+        <div class="bg-blue-50 rounded-lg p-2 flex-shrink-0"><i data-lucide="briefcase" class="w-4 h-4 text-brand-600"></i></div>
+        <span class="text-sm font-medium text-slate-700">Personal Career Support</span>
+      </div>
+      <div data-animate data-delay="100" class="bg-white border border-slate-200 rounded-xl px-5 py-4 flex items-center gap-3 hover:border-transparent hover:ring-2 hover:ring-violet-500 transition-all duration-200">
+        <div class="bg-violet-50 rounded-lg p-2 flex-shrink-0"><i data-lucide="globe" class="w-4 h-4 text-violet-600"></i></div>
+        <span class="text-sm font-medium text-slate-700">Global Job Opportunities</span>
+      </div>
+      <div data-animate data-delay="200" class="bg-white border border-slate-200 rounded-xl px-5 py-4 flex items-center gap-3 hover:border-transparent hover:ring-2 hover:ring-emerald-500 transition-all duration-200">
+        <div class="bg-emerald-50 rounded-lg p-2 flex-shrink-0"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-600"></i></div>
+        <span class="text-sm font-medium text-slate-700">Placement Assistance</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES PREVIEW ===== -->
+<section class="relative bg-white py-20 overflow-hidden">
+
+  <!-- Brand-colored grid overlay -->
+  <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="offerGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+          <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#2563eb" stroke-width="0.8" opacity="0.15"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#offerGrid)" />
+    </svg>
+  </div>
+
+  <!-- Corner accent glows -->
+  <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-brand-600 opacity-[0.05] blur-[64px] pointer-events-none" aria-hidden="true"></div>
+  <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-brand-500 opacity-[0.05] blur-[64px] pointer-events-none" aria-hidden="true"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14" data-animate>
+      <span class="text-xs font-semibold tracking-widest uppercase text-brand-600">Our Services</span>
+      <h2 class="mt-3 text-3xl font-bold text-slate-900 tracking-tight">What We Offer</h2>
+      <p class="mt-4 text-slate-600 leading-relaxed">Comprehensive career support from resume to offer letter.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div data-animate data-delay="0" class="bg-white border border-slate-200 rounded-xl p-7 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+        <i data-lucide="file-text" class="w-7 h-7 text-brand-600 mb-4"></i>
+        <h3 class="text-base font-semibold text-slate-900 mb-2">Resume Building &amp; Profile Branding</h3>
+        <p class="text-sm text-slate-600 leading-relaxed mb-4">Professional, ATS-friendly resumes and LinkedIn profiles crafted to get you noticed by recruiters worldwide.</p>
+        <ul class="space-y-1.5 mb-5">
+          <li class="flex items-center gap-2 text-xs text-slate-500"><span class="w-1 h-1 rounded-full bg-brand-500 flex-shrink-0"></span>Skill-focused resumes</li>
+          <li class="flex items-center gap-2 text-xs text-slate-500"><span class="w-1 h-1 rounded-full bg-brand-500 flex-shrink-0"></span>ATS optimization</li>
+          <li class="flex items-center gap-2 text-xs text-slate-500"><span class="w-1 h-1 rounded-full bg-brand-500 flex-shrink-0"></span>LinkedIn profile polish</li>
+        </ul>
+        <a href="services.html" class="text-sm font-semibold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1 transition-colors duration-200">Learn More <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+      </div>
+      <div data-animate data-delay="100" class="bg-white border border-slate-200 rounded-xl p-7 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+        <i data-lucide="book-open" class="w-7 h-7 text-brand-600 mb-4"></i>
+        <h3 class="text-base font-semibold text-slate-900 mb-2">Training &amp; Skill Development</h3>
+        <p class="text-sm text-slate-600 leading-relaxed mb-4">Structured programs covering technical skills, communication, and interview preparation to make you a standout candidate.</p>
+        <ul class="space-y-1.5 mb-5">
+          <li class="flex items-center gap-2 text-xs text-slate-500"><span class="w-1 h-1 rounded-full bg-brand-500 flex-shrink-0"></span>Technical skills</li>
+          <li class="flex items-center gap-2 text-xs text-slate-500"><span class="w-1 h-1 rounded-full bg-brand-500 flex-shrink-0"></span>Mock interviews</li>
+          <li class="flex items-center gap-2 text-xs text-slate-500"><span class="w-1 h-1 rounded-full bg-brand-500 flex-shrink-0"></span>Job-readiness programs</li>
+        </ul>
+        <a href="services.html" class="text-sm font-semibold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1 transition-colors duration-200">Learn More <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+      </div>
+      <div data-animate data-delay="200" class="bg-white border border-slate-200 rounded-xl p-7 hover:shadow-md hover:-translate-y-0.5 transition-all duration-200">
+        <i data-lucide="globe" class="w-7 h-7 text-brand-600 mb-4"></i>
+        <h3 class="text-base font-semibold text-slate-900 mb-2">Global Job Access</h3>
+        <p class="text-sm text-slate-600 leading-relaxed mb-4">Curated, verified job listings across India and 30+ countries, regularly updated and matched to your skills and goals.</p>
+        <ul class="space-y-1.5 mb-5">
+          <li class="flex items-center gap-2 text-xs text-slate-500"><span class="w-1 h-1 rounded-full bg-brand-500 flex-shrink-0"></span>30+ countries</li>
+          <li class="flex items-center gap-2 text-xs text-slate-500"><span class="w-1 h-1 rounded-full bg-brand-500 flex-shrink-0"></span>Remote &amp; onsite</li>
+          <li class="flex items-center gap-2 text-xs text-slate-500"><span class="w-1 h-1 rounded-full bg-brand-500 flex-shrink-0"></span>Direct referrals</li>
+        </ul>
+        <a href="services.html" class="text-sm font-semibold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1 transition-colors duration-200">Learn More <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+
+<section class="bg-slate-50 py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12" data-animate>
+      <span class="text-xs font-semibold tracking-widest uppercase text-brand-600">Student Success Stories</span>
+      <h2 class="mt-3 text-3xl font-bold text-slate-900 tracking-tight">What Our Students Say</h2>
+      <p class="mt-4 text-slate-600">Hear from professionals we've helped launch their careers.</p>
+    </div>
+    <div class="max-w-3xl mx-auto">
+      <div class="overflow-hidden">
+        <div id="carouselTrack" class="flex transition-transform duration-500 ease-in-out">
+          <div data-slide class="w-full flex-shrink-0 px-4">
+            <div class="bg-white border border-slate-200 rounded-2xl p-8 text-center">
+              <div class="text-amber-400 text-lg tracking-widest mb-5">★★★★★</div>
+              <p class="text-slate-700 leading-relaxed text-base italic mb-6">"Global Hire didn't just help me find a job — they helped me become the right candidate for it. The resume guidance and mock interviews gave me real confidence walking into my first interview abroad."</p>
+              <div class="flex items-center justify-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center font-bold text-sm">PM</div>
+                <div class="text-left">
+                  <div class="text-sm font-semibold text-slate-900">Priya M.</div>
+                  <div class="text-xs text-slate-500">Software Developer, Singapore</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-slide class="w-full flex-shrink-0 px-4">
+            <div class="bg-white border border-slate-200 rounded-2xl p-8 text-center">
+              <div class="text-amber-400 text-lg tracking-widest mb-5">★★★★★</div>
+              <p class="text-slate-700 leading-relaxed text-base italic mb-6">"I was applying to jobs for months with zero responses. After Global Hire rebuilt my resume and coached me, I had three interview calls within two weeks. The difference was night and day."</p>
+              <div class="flex items-center justify-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center font-bold text-sm">AK</div>
+                <div class="text-left">
+                  <div class="text-sm font-semibold text-slate-900">Aman K.</div>
+                  <div class="text-xs text-slate-500">Marketing Analyst, Dubai</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div data-slide class="w-full flex-shrink-0 px-4">
+            <div class="bg-white border border-slate-200 rounded-2xl p-8 text-center">
+              <div class="text-amber-400 text-lg tracking-widest mb-5">★★★★★</div>
+              <p class="text-slate-700 leading-relaxed text-base italic mb-6">"The team stayed with me at every step — from resume writing to salary negotiation. I never felt lost. They genuinely cared about my outcome, not just placing me."</p>
+              <div class="flex items-center justify-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center font-bold text-sm">NP</div>
+                <div class="text-left">
+                  <div class="text-sm font-semibold text-slate-900">Neha P.</div>
+                  <div class="text-xs text-slate-500">Business Analyst, Bangalore</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="carouselDots" class="flex justify-center gap-2 mt-8" aria-label="Carousel navigation"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== HOW IT WORKS ===== -->
+<section class="relative bg-brand-950 overflow-hidden py-20">
+
+  <!-- Grid overlay -->
+  <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="howWorksGrid" width="56" height="56" patternUnits="userSpaceOnUse">
+          <path d="M 56 0 L 0 0 0 56" fill="none" stroke="white" stroke-width="0.6" opacity="0.09"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#howWorksGrid)" />
+    </svg>
+  </div>
+
+  <!-- Glow blobs -->
+  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[280px] rounded-full bg-brand-700 opacity-[0.14] blur-[100px] pointer-events-none" aria-hidden="true"></div>
+  <div class="absolute -top-20 -left-20 w-72 h-72 rounded-full bg-brand-600 opacity-[0.08] blur-[70px] pointer-events-none" aria-hidden="true"></div>
+  <div class="absolute -bottom-20 -right-20 w-72 h-72 rounded-full bg-violet-600 opacity-[0.08] blur-[70px] pointer-events-none" aria-hidden="true"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14" data-animate>
+      <span class="text-xs font-semibold tracking-widest uppercase text-brand-400">The Process</span>
+      <h2 class="mt-3 text-3xl font-bold text-white tracking-tight">From Application to Offer in 3 Steps</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- Step 01 — Blue -->
+      <div data-animate data-delay="0" class="bg-white/[0.05] border border-white/10 rounded-2xl p-8 text-center hover:border-transparent hover:ring-2 hover:ring-brand-400 hover:bg-white/[0.08] transition-all duration-200">
+        <div class="text-7xl font-bold text-white/10 leading-none mb-4 select-none" aria-hidden="true">01</div>
+        <div class="w-12 h-12 bg-brand-500/20 rounded-xl flex items-center justify-center mx-auto mb-4">
+          <i data-lucide="search" class="w-6 h-6 text-brand-300"></i>
+        </div>
+        <h3 class="text-base font-semibold text-white mb-2">Share Your Goals</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">Tell us about your background, target role, and career aspirations. We'll assess your profile and build a personalized roadmap.</p>
+      </div>
+
+      <!-- Step 02 — Violet -->
+      <div data-animate data-delay="100" class="bg-white/[0.05] border border-white/10 rounded-2xl p-8 text-center hover:border-transparent hover:ring-2 hover:ring-violet-400 hover:bg-white/[0.08] transition-all duration-200">
+        <div class="text-7xl font-bold text-white/10 leading-none mb-4 select-none" aria-hidden="true">02</div>
+        <div class="w-12 h-12 bg-violet-500/20 rounded-xl flex items-center justify-center mx-auto mb-4">
+          <i data-lucide="settings" class="w-6 h-6 text-violet-300"></i>
+        </div>
+        <h3 class="text-base font-semibold text-white mb-2">We Prepare You</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">Our team crafts your resume, sharpens your skills, and runs mock interviews until you're fully ready to compete globally.</p>
+      </div>
+
+      <!-- Step 03 — Emerald -->
+      <div data-animate data-delay="200" class="bg-white/[0.05] border border-white/10 rounded-2xl p-8 text-center hover:border-transparent hover:ring-2 hover:ring-emerald-400 hover:bg-white/[0.08] transition-all duration-200">
+        <div class="text-7xl font-bold text-white/10 leading-none mb-4 select-none" aria-hidden="true">03</div>
+        <div class="w-12 h-12 bg-emerald-500/20 rounded-xl flex items-center justify-center mx-auto mb-4">
+          <i data-lucide="check-circle" class="w-6 h-6 text-emerald-400"></i>
+        </div>
+        <h3 class="text-base font-semibold text-white mb-2">Get Hired</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">We connect you with verified opportunities, facilitate introductions, and support you straight through to your offer letter.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA BANNER ===== -->
+<section class="bg-brand-600 py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-animate>
+    <h2 class="text-3xl font-bold text-white tracking-tight">Ready to Start Your Career Journey?</h2>
+    <p class="mt-4 text-blue-100 text-lg max-w-xl mx-auto">Join hundreds of students and freshers who've launched their global careers with Global Hire.</p>
+    <div class="flex flex-wrap justify-center gap-4 mt-8">
+      <a href="contact.html" class="bg-white text-brand-600 hover:bg-blue-50 font-semibold px-6 py-3 rounded-lg transition-colors duration-200">Talk to a Career Advisor</a>
+      <a href="services.html" class="border border-white text-white hover:bg-brand-700 font-semibold px-6 py-3 rounded-lg transition-colors duration-200">View Our Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="bg-slate-50 py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+      <div data-animate data-delay="0">
+        <span class="text-xs font-semibold tracking-widest uppercase text-brand-600">Questions Answered</span>
+        <h2 class="mt-3 text-3xl font-bold text-slate-900 tracking-tight">Frequently Asked Questions</h2>
+        <p class="mt-4 text-slate-600 leading-relaxed">We've answered the questions students ask most. If you don't see yours here, reach out directly — we're always happy to help.</p>
+        <a href="contact.html" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-brand-600 hover:text-brand-700 transition-colors duration-200">
+          Have more questions? Contact us <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+      <div data-animate data-delay="150">
+        <div data-faq-item data-open="false" class="border-b border-slate-200">
+          <button data-faq-trigger class="w-full flex justify-between items-center py-5 text-left" aria-expanded="false">
+            <span class="font-semibold text-slate-900 pr-4 text-sm">Is Global Hire for students and freshers?</span>
+            <i data-lucide="chevron-down" data-faq-icon class="w-5 h-5 text-slate-400 flex-shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div data-faq-content class="max-h-0 overflow-hidden transition-all duration-300 ease-out">
+            <p class="text-slate-600 leading-relaxed pb-5 pr-8 text-sm">Absolutely. We built Global Hire specifically for students, recent graduates, and early-career professionals. Whether you're applying for your first internship or looking for your first full-time role abroad, we have the tools and connections to help.</p>
+          </div>
+        </div>
+        <div data-faq-item data-open="false" class="border-b border-slate-200">
+          <button data-faq-trigger class="w-full flex justify-between items-center py-5 text-left" aria-expanded="false">
+            <span class="font-semibold text-slate-900 pr-4 text-sm">Do you share real, verified job opportunities?</span>
+            <i data-lucide="chevron-down" data-faq-icon class="w-5 h-5 text-slate-400 flex-shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div data-faq-content class="max-h-0 overflow-hidden transition-all duration-300 ease-out">
+            <p class="text-slate-600 leading-relaxed pb-5 pr-8 text-sm">Yes. Every job listing on our platform is manually verified by our team. We work directly with employers and recruitment partners across India, the UAE, the UK, the US, and beyond to ensure every opportunity is genuine.</p>
+          </div>
+        </div>
+        <div data-faq-item data-open="false" class="border-b border-slate-200">
+          <button data-faq-trigger class="w-full flex justify-between items-center py-5 text-left" aria-expanded="false">
+            <span class="font-semibold text-slate-900 pr-4 text-sm">Do I need prior work experience to join?</span>
+            <i data-lucide="chevron-down" data-faq-icon class="w-5 h-5 text-slate-400 flex-shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div data-faq-content class="max-h-0 overflow-hidden transition-all duration-300 ease-out">
+            <p class="text-slate-600 leading-relaxed pb-5 pr-8 text-sm">Not at all. We specialize in helping beginners. Our resume building, skills training, and interview coaching are designed for people starting from zero. We'll help you build the credentials and confidence to compete.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOG ===== -->
+<section class="relative bg-slate-900 overflow-hidden py-20">
+
+  <!-- Dot matrix background -->
+  <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+    <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <pattern id="blogDots" width="24" height="24" patternUnits="userSpaceOnUse">
+          <circle cx="12" cy="12" r="1" fill="white" opacity="0.07"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#blogDots)" />
+    </svg>
+  </div>
+
+  <!-- Colour washes -->
+  <div class="absolute top-0 left-0 w-[480px] h-[480px] rounded-full bg-brand-700 opacity-[0.12] blur-[100px] pointer-events-none" aria-hidden="true"></div>
+  <div class="absolute bottom-0 right-0 w-[400px] h-[400px] rounded-full bg-violet-700 opacity-[0.10] blur-[90px] pointer-events-none" aria-hidden="true"></div>
+  <div class="absolute top-1/2 right-1/4 -translate-y-1/2 w-64 h-64 rounded-full bg-brand-500 opacity-[0.06] blur-[60px] pointer-events-none" aria-hidden="true"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-14" data-animate>
+      <span class="text-xs font-semibold tracking-widest uppercase text-brand-400">Insights &amp; Resources</span>
+      <h2 class="mt-3 text-3xl font-bold text-white tracking-tight">From Our Blog</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <!-- Post 1 — Brand blue ring -->
+      <article data-animate data-delay="0" class="bg-white border border-slate-200 rounded-xl overflow-hidden hover:border-transparent hover:ring-2 hover:ring-brand-500 hover:shadow-2xl hover:-translate-y-1 transition-all duration-200">
+        <div class="h-2 bg-brand-600"></div>
+        <div class="p-6">
+          <div class="text-xs font-semibold text-brand-600 uppercase tracking-wide mb-1">Career Tips</div>
+          <div class="text-xs text-slate-400 mb-3">March 15, 2026</div>
+          <h3 class="text-sm font-semibold text-slate-900 leading-snug mb-3">How to Write an ATS-Friendly Resume That Actually Gets Noticed</h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">Most resumes are filtered out before a human ever reads them. Here's how to format and keyword-optimize your resume to pass automated screening systems used by global employers.</p>
+          <a href="#" class="text-xs font-semibold text-brand-600 hover:text-brand-700 inline-flex items-center gap-1 transition-colors duration-200">Read Article <i data-lucide="arrow-right" class="w-3 h-3"></i></a>
+        </div>
+      </article>
+
+      <!-- Post 2 — Violet ring -->
+      <article data-animate data-delay="100" class="bg-white border border-slate-200 rounded-xl overflow-hidden hover:border-transparent hover:ring-2 hover:ring-violet-500 hover:shadow-2xl hover:-translate-y-1 transition-all duration-200">
+        <div class="h-2 bg-violet-500"></div>
+        <div class="p-6">
+          <div class="text-xs font-semibold text-violet-600 uppercase tracking-wide mb-1">Global Jobs</div>
+          <div class="text-xs text-slate-400 mb-3">February 28, 2026</div>
+          <h3 class="text-sm font-semibold text-slate-900 leading-snug mb-3">Top 5 Countries Actively Hiring Indian Tech Professionals in 2026</h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">From Singapore to Canada, international demand for Indian tech talent has never been higher. We break down where the opportunities are and how to position yourself to get them.</p>
+          <a href="#" class="text-xs font-semibold text-violet-600 hover:text-violet-700 inline-flex items-center gap-1 transition-colors duration-200">Read Article <i data-lucide="arrow-right" class="w-3 h-3"></i></a>
+        </div>
+      </article>
+
+      <!-- Post 3 — Emerald ring -->
+      <article data-animate data-delay="200" class="bg-white border border-slate-200 rounded-xl overflow-hidden hover:border-transparent hover:ring-2 hover:ring-emerald-500 hover:shadow-2xl hover:-translate-y-1 transition-all duration-200">
+        <div class="h-2 bg-emerald-500"></div>
+        <div class="p-6">
+          <div class="text-xs font-semibold text-emerald-600 uppercase tracking-wide mb-1">Interview Prep</div>
+          <div class="text-xs text-slate-400 mb-3">February 10, 2026</div>
+          <h3 class="text-sm font-semibold text-slate-900 leading-snug mb-3">The 7 Interview Questions You'll Always Get (And How to Answer Them)</h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-4">Interviewers across industries ask the same core questions. We've compiled the most common ones along with frameworks for crafting confident, memorable answers.</p>
+          <a href="#" class="text-xs font-semibold text-emerald-600 hover:text-emerald-700 inline-flex items-center gap-1 transition-colors duration-200">Read Article <i data-lucide="arrow-right" class="w-3 h-3"></i></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FINAL CTA ===== -->
+<section class="bg-slate-900 py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-animate>
+    <h2 class="text-3xl font-bold text-white tracking-tight">Start Your Career Journey With Global Hire</h2>
+    <p class="mt-4 text-slate-400 max-w-2xl mx-auto leading-relaxed">Get resume support, skill training, interview coaching, and access to verified global opportunities — everything students and freshers need.</p>
+    <a href="contact.html" class="mt-8 inline-block bg-brand-600 hover:bg-brand-700 text-white font-semibold px-8 py-3 rounded-lg transition-colors duration-200">Talk to a Career Advisor</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-slate-900 text-slate-400">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-10">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <a href="index.html" class="inline-block mb-4">
+          <img src="Global_Hire_logo-02.jpg-removebg-preview-e1770449885278.png" alt="Global Hire" class="h-10 w-auto brightness-0 invert" />
+        </a>
+        <p class="text-sm leading-relaxed mb-6">India's trusted career enablement and recruitment platform for students, freshers, and early-career professionals.</p>
+        <div class="flex gap-2 flex-wrap">
+          <a href="#" aria-label="Facebook" class="bg-slate-700 hover:bg-brand-600 p-2 rounded transition-colors duration-200">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter" class="bg-slate-700 hover:bg-brand-600 p-2 rounded transition-colors duration-200">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="bg-slate-700 hover:bg-brand-600 p-2 rounded transition-colors duration-200">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0f172a"/></svg>
+          </a>
+          <a href="#" aria-label="Pinterest" class="bg-slate-700 hover:bg-brand-600 p-2 rounded transition-colors duration-200">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.08 3.16 9.43 7.63 11.17-.1-.95-.2-2.4.04-3.44.22-.94 1.41-5.97 1.41-5.97s-.36-.72-.36-1.78c0-1.67.97-2.91 2.17-2.91 1.02 0 1.52.77 1.52 1.69 0 1.03-.66 2.57-.99 4-.28 1.19.6 2.17 1.78 2.17 2.13 0 3.77-2.25 3.77-5.5 0-2.87-2.06-4.88-5.01-4.88-3.41 0-5.42 2.56-5.42 5.21 0 1.03.4 2.14.89 2.74a.36.36 0 0 1 .08.34l-.33 1.36c-.05.22-.17.27-.4.16-1.5-.7-2.44-2.89-2.44-4.65 0-3.79 2.75-7.26 7.93-7.26 4.16 0 7.4 2.97 7.4 6.93 0 4.14-2.61 7.46-6.23 7.46-1.22 0-2.36-.63-2.75-1.38l-.75 2.85c-.27 1.04-1 2.35-1.49 3.15C9.57 23.81 10.76 24 12 24c6.63 0 12-5.37 12-12S18.63 0 12 0z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="text-sm font-semibold text-white uppercase tracking-widest mb-4">Company</h4>
+        <ul class="space-y-2.5">
+          <li><a href="index.html" class="text-sm hover:text-white transition-colors duration-200">Home</a></li>
+          <li><a href="services.html" class="text-sm hover:text-white transition-colors duration-200">Services</a></li>
+          <li><a href="about.html" class="text-sm hover:text-white transition-colors duration-200">About Us</a></li>
+          <li><a href="contact.html" class="text-sm hover:text-white transition-colors duration-200">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-sm font-semibold text-white uppercase tracking-widest mb-4">Services</h4>
+        <ul class="space-y-2.5">
+          <li><a href="services.html" class="text-sm hover:text-white transition-colors duration-200">Resume Building</a></li>
+          <li><a href="services.html" class="text-sm hover:text-white transition-colors duration-200">Skill Training</a></li>
+          <li><a href="services.html" class="text-sm hover:text-white transition-colors duration-200">Global Job Access</a></li>
+          <li><a href="services.html" class="text-sm hover:text-white transition-colors duration-200">Candidate Portal</a></li>
+          <li><a href="services.html" class="text-sm hover:text-white transition-colors duration-200">Placement Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-sm font-semibold text-white uppercase tracking-widest mb-4">Contact Us</h4>
+        <ul class="space-y-4">
+          <li class="flex items-start gap-3"><i data-lucide="map-pin" class="w-4 h-4 text-brand-400 mt-0.5 flex-shrink-0"></i><span class="text-sm">7901 4th St N, STE 300, St. Petersburg, FL 33702</span></li>
+          <li class="flex items-center gap-3"><i data-lucide="mail" class="w-4 h-4 text-brand-400 flex-shrink-0"></i><a href="mailto:Info@global-hire.in" class="text-sm hover:text-white transition-colors duration-200">Info@global-hire.in</a></li>
+          <li class="flex items-center gap-3"><i data-lucide="phone" class="w-4 h-4 text-brand-400 flex-shrink-0"></i><a href="tel:+917984684508" class="text-sm hover:text-white transition-colors duration-200">+91 79846 84508</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="border-t border-slate-700">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row justify-between items-center gap-3">
+      <p class="text-xs text-slate-500">© 2026 Global Hire. All Rights Reserved.</p>
+      <div class="flex gap-5">
+        <a href="#" class="text-xs text-slate-500 hover:text-slate-300 transition-colors duration-200">Privacy Policy</a>
+        <a href="#" class="text-xs text-slate-500 hover:text-slate-300 transition-colors duration-200">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== WHATSAPP FLOAT ===== -->
+<a href="https://wa.me/917984684508" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp"
+   class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20ba58] text-white p-4 rounded-full shadow-lg transition-colors duration-200 flex items-center justify-center">
+  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.002 0C5.373 0 0 5.373 0 12c0 2.117.551 4.103 1.515 5.832L.057 23.925a.5.5 0 0 0 .624.601l6.281-1.638A11.945 11.945 0 0 0 12.002 24C18.63 24 24 18.627 24 12S18.63 0 12.002 0zm0 21.818a9.815 9.815 0 0 1-5.003-1.372l-.359-.213-3.717.968.993-3.617-.234-.372A9.783 9.783 0 0 1 2.182 12c0-5.415 4.405-9.818 9.82-9.818 5.414 0 9.818 4.403 9.818 9.818 0 5.414-4.404 9.818-9.818 9.818z"/></svg>
+</a>
+
+<!-- ===== LOGIN MODAL ===== -->
+<div id="loginModal" class="hidden fixed inset-0 bg-black/50 backdrop-blur-sm z-50 items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+  <div class="bg-white rounded-2xl shadow-2xl w-full max-w-md overflow-hidden">
+    <div class="flex items-center justify-between p-6 border-b border-slate-100">
+      <div>
+        <h3 id="modalHeading" class="text-lg font-semibold text-slate-900">Welcome to Global Hire</h3>
+        <p class="text-sm text-slate-500 mt-0.5">Sign in or create your account</p>
+      </div>
+      <button id="modalClose" class="p-2 hover:bg-slate-100 rounded-lg text-slate-500 transition-colors duration-200" aria-label="Close modal">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+    </div>
+    <div class="flex border-b border-slate-100">
+      <button data-modal-tab="login" class="flex-1 py-3.5 text-sm font-semibold text-brand-600 border-b-2 border-brand-600 transition-colors duration-200">Login</button>
+      <button data-modal-tab="signup" class="flex-1 py-3.5 text-sm font-semibold text-slate-500 border-b-2 border-transparent transition-colors duration-200">Sign Up</button>
+    </div>
+    <div class="p-6">
+      <form id="loginFormEl" data-modal-form="login" novalidate>
+        <div id="loginFields">
+          <div class="mb-4" data-field-group>
+            <label class="block text-sm font-medium text-slate-700 mb-1.5" for="login-email">Email Address</label>
+            <input type="email" id="login-email" name="login-email" placeholder="you@email.com" class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-colors duration-200" />
+            <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+          </div>
+          <div class="mb-4" data-field-group>
+            <label class="block text-sm font-medium text-slate-700 mb-1.5" for="login-pass">Password</label>
+            <input type="password" id="login-pass" name="login-pass" placeholder="Your password" class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-colors duration-200" />
+            <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+          </div>
+          <div class="flex justify-between items-center mb-5">
+            <label class="flex items-center gap-2 text-sm text-slate-600 cursor-pointer"><input type="checkbox" name="remember" class="rounded border-slate-300 text-brand-600" /> Remember me</label>
+            <button type="button" id="forgotLink" class="text-sm text-brand-600 hover:text-brand-700 font-medium">Forgot password?</button>
+          </div>
+          <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-semibold py-3 rounded-lg transition-colors duration-200">Sign In</button>
+        </div>
+        <div id="forgotFields" class="hidden">
+          <p class="text-sm text-slate-600 mb-4">Enter your email and we'll send you a reset link.</p>
+          <div class="mb-4" data-field-group>
+            <label class="block text-sm font-medium text-slate-700 mb-1.5" for="forgot-email">Email Address</label>
+            <input type="email" id="forgot-email" name="forgot-email" placeholder="you@email.com" class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-colors duration-200" />
+          </div>
+          <form id="forgotFormEl">
+            <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-semibold py-3 rounded-lg transition-colors duration-200 mb-3">Send Reset Link</button>
+          </form>
+          <button type="button" id="backToLogin" class="w-full text-sm text-slate-500 hover:text-slate-700 transition-colors duration-200 text-center">← Back to login</button>
+        </div>
+      </form>
+      <form id="signupFormEl" data-modal-form="signup" class="hidden" novalidate>
+        <div class="mb-4" data-field-group>
+          <label class="block text-sm font-medium text-slate-700 mb-1.5" for="signup-name">Full Name</label>
+          <input type="text" id="signup-name" name="signup-name" placeholder="Your full name" class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-colors duration-200" />
+          <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+        </div>
+        <div class="mb-4" data-field-group>
+          <label class="block text-sm font-medium text-slate-700 mb-1.5" for="signup-email">Email Address</label>
+          <input type="email" id="signup-email" name="signup-email" placeholder="you@email.com" class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-colors duration-200" />
+          <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+        </div>
+        <div class="mb-4" data-field-group>
+          <label class="block text-sm font-medium text-slate-700 mb-1.5" for="signup-pass">Password</label>
+          <input type="password" id="signup-pass" name="signup-pass" placeholder="Min. 6 characters" class="w-full border border-slate-300 rounded-lg px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-colors duration-200" />
+          <p class="text-red-500 text-xs mt-1 min-h-[1rem]" data-field-error></p>
+        </div>
+        <label class="flex items-start gap-2 text-sm text-slate-600 cursor-pointer mb-5"><input type="checkbox" name="newsletter" class="mt-0.5 rounded border-slate-300 text-brand-600" /> Subscribe to our newsletter for career tips and job alerts</label>
+        <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-semibold py-3 rounded-lg transition-colors duration-200">Create Account</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ===== COOKIE BANNER ===== -->
+<div id="cookieBanner" class="hidden fixed bottom-0 left-0 right-0 z-40 bg-slate-900 border-t border-slate-700">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+    <div class="flex items-start gap-3 flex-1">
+      <i data-lucide="cookie" class="w-5 h-5 text-brand-400 flex-shrink-0 mt-0.5"></i>
+      <p class="text-slate-300 text-sm leading-relaxed">We use cookies to improve your experience and analyze site traffic. By clicking "Accept All", you consent to our use of cookies. <a href="#" class="text-brand-400 hover:text-brand-300 underline">Learn more</a></p>
+    </div>
+    <div class="flex gap-3 flex-shrink-0">
+      <button id="cookieDecline" class="text-slate-400 hover:text-white text-sm font-medium transition-colors duration-200 px-4 py-2">Decline</button>
+      <button id="cookieAccept" class="bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold px-5 py-2 rounded-lg transition-colors duration-200">Accept All</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
